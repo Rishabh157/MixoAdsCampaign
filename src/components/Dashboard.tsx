@@ -1,7 +1,6 @@
 import React, { useState, useEffect, useMemo } from 'react';
 import { api, APIError } from '../services/api';
 import type {
-    Campaign,
     CampaignWithInsights,
     Insights,
     StatusFilter,
